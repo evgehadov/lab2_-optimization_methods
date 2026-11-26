@@ -1,0 +1,6 @@
+сценарий,LP_статус,MILP_статус,LP_время_ч,MILP_время_ч,цели_совпали,назначения_совпали,LP_решение_целое,MILP_gap,MILP_узлов,LP_мс,MILP_мс
+базовый,optimal,optimal,40.0,40.0,True,True,True,0.0,1.0,0.369,0.477
+дефицитный_1,optimal,optimal,47.0,47.0,True,True,True,0.0,1.0,0.375,0.473
+дефицитный_2,optimal,optimal,48.0,48.0,True,True,True,0.0,1.0,0.366,0.465
+стрессовый,optimal,optimal,56.4,56.4,True,True,True,0.0,1.0,0.368,0.511
+несовместный,infeasible,infeasible,,,,,,,,0.225,0.204
